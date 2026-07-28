@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- ============================================================
+       MÉTA DE BASE
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D6EFD">
+
+  <!-- ============================================================
+       SEO
+       👉 MODIFIEZ ces textes avec le nom de votre entreprise / ville
+       ============================================================ -->
+  <title>AquaPro Plomberie — Plombier à Paris | Dépannage 7j/7 & Devis gratuit</title>
+  <meta name="description" content="AquaPro Plomberie, votre plombier à Paris et en Île-de-France. Dépannage urgent, recherche de fuite, débouchage, installation sanitaire. Devis gratuit, déplacement inclus, intervention rapide 7j/7.">
+  <meta name="keywords" content="plombier Paris, dépannage plomberie, recherche de fuite, débouchage canalisation, installation chauffe-eau, plombier urgence 7j/7">
+  <meta name="author" content="AquaPro Plomberie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://votre-domaine.fr/">
+
+  <!-- ============================================================
+       OPEN GRAPH (Facebook, WhatsApp, LinkedIn…)
+       ============================================================ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AquaPro Plomberie">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="AquaPro Plomberie — Plombier à Paris | Dépannage 7j/7">
+  <meta property="og:description" content="Dépannage urgent, recherche de fuite, débouchage, installation sanitaire. Devis gratuit et déplacement inclus.">
+  <meta property="og:url" content="https://votre-domaine.fr/">
+  <meta property="og:image" content="https://votre-domaine.fr/images/og-image.jpg">
+  <meta property="og:image:alt" content="Plombier AquaPro en intervention">
+
+  <!-- ============================================================
+       TWITTER CARD
+       ============================================================ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AquaPro Plomberie — Plombier à Paris | Dépannage 7j/7">
+  <meta name="twitter:description" content="Dépannage urgent, recherche de fuite, débouchage, installation sanitaire. Devis gratuit.">
+  <meta name="twitter:image" content="https://votre-domaine.fr/images/og-image.jpg">
+
+  <!-- ============================================================
+       FAVICON + FEUILLE DE STYLE
+       ============================================================ -->
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ============================================================
+       DONNÉES STRUCTURÉES (SEO local — Google)
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "AquaPro Plomberie",
+    "image": "https://votre-domaine.fr/images/og-image.jpg",
+    "url": "https://votre-domaine.fr/",
+    "telephone": "+33612345678",
+    "email": "contact@aquapro-plomberie.fr",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 rue des Artisans",
+      "addressLocality": "Paris",
+      "postalCode": "75011",
+      "addressCountry": "FR"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "areaServed": "Paris et Île-de-France",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "128"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- Lien d'évitement : accessibilité clavier -->
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- ================================================================
+     SPRITE SVG — toutes les icônes du site sont définies ici une
+     seule fois, puis réutilisées avec <use href="#icon-xxx">.
+     Avantage : aucune requête réseau, couleur héritée (currentColor).
+     ================================================================ -->
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Icônes services -->
+    <symbol id="icon-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3l9.4-9.4a4 4 0 0 0-5-5l3.1 3.1-1.4 3.4-3.4 1.4-3.1-3.1a4 4 0 0 0 5 5"/>
+    </symbol>
+    <symbol id="icon-search-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M10.5 7.5c1.4 1.6 2.2 2.8 2.2 3.8a2.2 2.2 0 1 1-4.4 0c0-1 .8-2.2 2.2-3.8Z"/>
+    </symbol>
+    <symbol id="icon-drop-fix" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5c3.5 4.2 5.5 7.1 5.5 9.6a5.5 5.5 0 1 1-11 0c0-2.5 2-5.4 5.5-9.6Z"/><path d="M9.5 12.5l1.8 1.8 3.2-3.4"/>
+    </symbol>
+    <symbol id="icon-pipe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 7h5a4 4 0 0 1 4 4v2a4 4 0 0 0 4 4h5"/><rect x="2" y="4.5" width="3" height="5" rx="1"/><rect x="19" y="14.5" width="3" height="5" rx="1"/>
+    </symbol>
+    <symbol id="icon-sink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2Z"/><path d="M12 12V7a3 3 0 0 1 3-3h2"/><path d="M15 9h4"/>
+    </symbol>
+    <symbol id="icon-tap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 20h12"/><path d="M12 20v-6"/><path d="M8 10h8a4 4 0 0 0-4-4H9a3 3 0 0 0-3 3v1"/><path d="M12 10v4"/><path d="M16 8h4"/>
+    </symbol>
+    <symbol id="icon-boiler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="3" width="14" height="14" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M9 21h6"/><path d="M9 17v4"/><path d="M15 17v4"/>
+    </symbol>
+    <symbol id="icon-reno" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21h18"/><path d="M5 21V9l7-6 7 6v12"/><path d="M9.5 21v-6h5v6"/>
+    </symbol>
+    <symbol id="icon-wc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 4h5v6H5z"/><path d="M5 10h14v2a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6v-2Z"/><path d="M10 18l-1 3"/><path d="M14 18l1 3"/>
+    </symbol>
+    <symbol id="icon-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l7 3v5.5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5V6l7-3Z"/><path d="M9 12l2 2 4-4"/>
+    </symbol>
+
+    <!-- Icônes « Pourquoi nous choisir » -->
+    <symbol id="icon-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M9.5 8h5"/><path d="M9.5 12h5"/><path d="M9.5 16h3"/>
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 6h11v9H3z"/><path d="M14 9h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+    </symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>
+    </symbol>
+    <symbol id="icon-euro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M15.5 8.5A4.5 4.5 0 0 0 8 12a4.5 4.5 0 0 0 7.5 3.5"/><path d="M7 11h6"/><path d="M7 13.5h6"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>
+    </symbol>
+
+    <!-- Icônes utilitaires -->
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3.5 5.2 2 2 0 0 1 5.5 3h1Z"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.53 3.75 1.45 5.31L2 22l4.98-1.6a9.8 9.8 0 0 0 5.06 1.4h.01c5.43 0 9.83-4.4 9.83-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 1.8c2.15 0 4.17.84 5.7 2.36a8 8 0 0 1 2.36 5.69c0 4.45-3.62 8.05-8.06 8.05a8.1 8.1 0 0 1-4.1-1.12l-.3-.17-3.05.98.99-2.96-.19-.31a8 8 0 0 1-1.23-4.28c0-4.45 3.62-8.24 7.88-8.24Zm-3.4 4.03c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.6 4.13 3.64.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.43-.58 1.63-1.15.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.53-1.32-.73-1.8-.19-.47-.38-.4-.53-.41h-.45Z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="m12 17.3-6.2 3.3 1.2-6.9L2 8.8l7-1L12 1.5l3 6.3 7 1-5 4.9 1.2 6.9Z"/>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5"/><path d="m5 12 7-7 7 7"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12.5 4.5 4.5L19 7"/>
+    </symbol>
+
+    <!-- Réseaux sociaux -->
+    <symbol id="icon-facebook" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.4-.13-2.38 0-4 1.45-4 4.11V9.9H7.6V13h2.7v8h3.2Z"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M6.9 8.6H3.7V21h3.2V8.6ZM5.3 3a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.3 21h-3.2v-6.3c0-1.6-.6-2.6-2-2.6-1.1 0-1.7.7-2 1.4-.1.3-.1.6-.1 1V21H9.8s.04-11.1 0-12.4H13v1.8c.4-.7 1.2-1.7 3-1.7 2.2 0 3.9 1.4 3.9 4.5V21Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+
+<!-- ================================================================
+     EN-TÊTE — menu fixe en haut
+     ================================================================ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+
+    <!-- Logo -->
+    <a class="logo" href="#hero" aria-label="AquaPro Plomberie — retour en haut">
+      <span class="logo__mark" aria-hidden="true">
+        <svg class="icon" width="22" height="22"><use href="#icon-drop-fix"></use></svg>
+      </span>
+      <span class="logo__text">Aqua<strong>Pro</strong></span>
+    </a>
+
+    <!-- Navigation principale -->
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#apropos">À propos</a></li>
+        <li><a class="nav__link" href="#services">Services</a></li>
+        <li><a class="nav__link" href="#pourquoi">Pourquoi nous</a></li>
+        <li><a class="nav__link" href="#processus">Comment ça marche</a></li>
+        <li><a class="nav__link" href="#avis">Avis</a></li>
+        <li><a class="nav__link" href="#faq">FAQ</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li class="nav__item--cta">
+          <!-- 👉 Remplacez le numéro par le vôtre (format international) -->
+          <a class="btn btn--primary btn--sm" href="tel:+33612345678">
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            06 12 34 56 78
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Bouton hamburger (mobile) -->
+    <button class="burger" id="burger" type="button"
+            aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+      <span class="burger__bar"></span>
+      <span class="burger__bar"></span>
+      <span class="burger__bar"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Voile sombre affiché derrière le menu mobile ouvert -->
+<div class="nav-overlay" id="navOverlay" hidden></div>
+
+
+<main id="main">
+
+  <!-- ==============================================================
+       1. HERO
+       ============================================================== -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Disponible 7j/7 — Intervention en 30 min
+        </p>
+
+        <h1 class="hero__title">
+          Votre plombier de confiance à <span class="text-gradient">Paris</span> et en Île-de-France
+        </h1>
+
+        <p class="hero__subtitle">
+          Dépannage urgent, recherche de fuite, débouchage et installation sanitaire.
+          Un travail soigné, des prix transparents et un devis gratuit avant toute intervention.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#contact">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-quote"></use></svg>
+            Demander un devis
+          </a>
+          <a class="btn btn--outline btn--lg" href="tel:+33612345678">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            Appeler maintenant
+          </a>
+        </div>
+
+        <!-- Points de réassurance -->
+        <ul class="hero__badges">
+          <li><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"></use></svg> Devis gratuit</li>
+          <li><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"></use></svg> Déplacement inclus</li>
+          <li><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"></use></svg> Travail garanti 1 an</li>
+        </ul>
+      </div>
+
+      <!-- Visuel du hero (illustration SVG légère, aucun téléchargement) -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card">
+          <svg class="icon hero__card-icon" width="30" height="30"><use href="#icon-bolt"></use></svg>
+          <div>
+            <strong>Urgence 24h/24</strong>
+            <span>Fuite, dégât des eaux…</span>
+          </div>
+        </div>
+        <div class="hero__blob"></div>
+        <svg class="hero__illustration" viewBox="0 0 420 420" role="img" aria-label="Illustration plomberie">
+          <circle cx="210" cy="210" r="170" fill="rgba(13,110,253,.08)"/>
+          <circle cx="210" cy="210" r="125" fill="rgba(13,110,253,.14)"/>
+          <g fill="none" stroke="#0D6EFD" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M120 150h70a40 40 0 0 1 40 40v40a40 40 0 0 0 40 40h30"/>
+          </g>
+          <rect x="86" y="126" width="34" height="48" rx="8" fill="#0D6EFD"/>
+          <rect x="292" y="246" width="34" height="48" rx="8" fill="#0b5ed7"/>
+          <g fill="#0D6EFD" opacity=".55">
+            <path d="M150 250c10 12 16 20 16 27a16 16 0 0 1-32 0c0-7 6-15 16-27Z"/>
+            <path d="M196 296c7 9 11 14 11 19a11 11 0 0 1-22 0c0-5 4-10 11-19Z"/>
+          </g>
+        </svg>
+        <div class="hero__rating">
+          <span class="stars" aria-hidden="true">
+            <svg class="icon" width="16" height="16"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"></use></svg>
+          </span>
+          <strong>4,9/5</strong> — 128 avis clients
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       2. À PROPOS
+       ============================================================== -->
+  <section class="section" id="apropos">
+    <div class="container about__grid">
+
+      <div class="about__media reveal">
+        <!-- 👉 Remplacez par une vraie photo : images/atelier.jpg -->
+        <img src="images/a-propos.svg"
+             alt="Artisan plombier AquaPro en intervention chez un client"
+             width="640" height="520" loading="lazy" decoding="async">
+        <div class="about__badge">
+          <strong>15 ans</strong>
+          <span>d'expérience</span>
+        </div>
+      </div>
+
+      <div class="about__text reveal">
+        <p class="section__eyebrow">À propos</p>
+        <h2 class="section__title">Une entreprise artisanale, proche de ses clients</h2>
+        <p>
+          Depuis plus de 15 ans, <strong>AquaPro Plomberie</strong> accompagne les particuliers,
+          les syndics et les professionnels de Paris et d'Île-de-France. Notre équipe d'artisans
+          qualifiés intervient rapidement, avec du matériel professionnel et des pièces de qualité.
+        </p>
+        <p>
+          Nous croyons qu'une bonne plomberie commence par une relation claire :
+          un diagnostic honnête, un devis détaillé avant les travaux et aucun frais caché.
+          C'est ce qui nous vaut la confiance de plus de <strong>2 000 clients</strong>.
+        </p>
+
+        <!-- Chiffres clés -->
+        <ul class="stats">
+          <li class="stat"><span class="stat__num">15+</span><span class="stat__label">Années d'expérience</span></li>
+          <li class="stat"><span class="stat__num">2 000+</span><span class="stat__label">Interventions réalisées</span></li>
+          <li class="stat"><span class="stat__num">30 min</span><span class="stat__label">Délai moyen d'arrivée</span></li>
+          <li class="stat"><span class="stat__num">7j/7</span><span class="stat__label">Disponibilité</span></li>
+        </ul>
+
+        <a class="btn btn--primary" href="#contact">Parler à un plombier</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       3. NOS SERVICES
+       ============================================================== -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Nos prestations</p>
+        <h2 class="section__title">Tous nos services de plomberie</h2>
+        <p class="section__subtitle">
+          De la petite fuite à la rénovation complète, nous prenons en charge l'ensemble
+          de vos besoins en plomberie, avec un devis gratuit systématique.
+        </p>
+      </header>
+
+      <div class="grid grid--3 services__grid">
+
+        <!-- Chaque carte = un service. Dupliquez un bloc pour en ajouter un. -->
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-wrench"></use></svg></span>
+          <h3 class="card__title">Dépannage plomberie</h3>
+          <p class="card__text">Intervention d'urgence 7j/7 pour toute panne : fuite, rupture de canalisation, chasse d'eau ou robinetterie bloquée.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-search-drop"></use></svg></span>
+          <h3 class="card__title">Recherche de fuite</h3>
+          <p class="card__text">Détection non destructive par caméra thermique, gaz traceur et inspection vidéo. Localisation précise, sans casse inutile.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-drop-fix"></use></svg></span>
+          <h3 class="card__title">Réparation de fuite</h3>
+          <p class="card__text">Réparation durable de fuites sur cuivre, PER, PVC ou multicouche, avec remise en état propre après intervention.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-pipe"></use></svg></span>
+          <h3 class="card__title">Débouchage canalisation</h3>
+          <p class="card__text">Débouchage évier, douche, WC et colonne d'immeuble par furet électrique ou hydrocurage haute pression.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-sink"></use></svg></span>
+          <h3 class="card__title">Installation sanitaire</h3>
+          <p class="card__text">Pose de lavabo, douche, baignoire et meubles de salle de bain, raccordements et évacuations aux normes.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-tap"></use></svg></span>
+          <h3 class="card__title">Installation robinet</h3>
+          <p class="card__text">Remplacement et pose de robinetterie, mitigeurs thermostatiques et flexibles, avec conseils anti-gaspillage d'eau.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-boiler"></use></svg></span>
+          <h3 class="card__title">Installation chauffe-eau</h3>
+          <p class="card__text">Installation et remplacement de ballons électriques, thermodynamiques ou chauffe-eau instantanés, toutes marques.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-reno"></use></svg></span>
+          <h3 class="card__title">Rénovation plomberie</h3>
+          <p class="card__text">Réfection complète du réseau d'eau, mise aux normes et rénovation de salle de bain clé en main.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-wc"></use></svg></span>
+          <h3 class="card__title">Installation WC</h3>
+          <p class="card__text">Pose de WC classiques, suspendus ou broyeurs, avec bâti-support et raccordement complet.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon"><svg class="icon" width="26" height="26" aria-hidden="true"><use href="#icon-shield-check"></use></svg></span>
+          <h3 class="card__title">Entretien plomberie</h3>
+          <p class="card__text">Contrats d'entretien annuel : détartrage, vérification des joints et contrôle du réseau pour éviter les pannes.</p>
+        </article>
+
+      </div>
+
+      <!-- Bandeau d'appel à l'action -->
+      <div class="cta-banner reveal">
+        <div>
+          <h3>Un besoin urgent ? Nous sommes disponibles maintenant.</h3>
+          <p>Décrivez votre problème, nous vous rappelons sous 15 minutes.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a class="btn btn--white" href="tel:+33612345678">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            Appeler maintenant
+          </a>
+          <a class="btn btn--ghost-white" href="#contact">Devis gratuit</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       4. POURQUOI NOUS CHOISIR
+       ============================================================== -->
+  <section class="section" id="pourquoi">
+    <div class="container">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Nos engagements</p>
+        <h2 class="section__title">Pourquoi nous choisir ?</h2>
+        <p class="section__subtitle">Six bonnes raisons de nous confier votre installation.</p>
+      </header>
+
+      <div class="grid grid--3">
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-quote"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Devis gratuit</h3>
+            <p class="feature__text">Un devis détaillé et sans engagement, remis avant le début des travaux.</p>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-truck"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Déplacement inclus</h3>
+            <p class="feature__text">Aucun frais de déplacement facturé sur Paris et la petite couronne.</p>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-bolt"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Intervention rapide</h3>
+            <p class="feature__text">Un artisan chez vous en 30 minutes en moyenne pour les urgences.</p>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-shield-check"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Travail garanti</h3>
+            <p class="feature__text">Toutes nos interventions sont garanties 1 an, pièces et main-d'œuvre.</p>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-euro"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Prix transparents</h3>
+            <p class="feature__text">Tarifs annoncés à l'avance, sans surprise ni supplément caché.</p>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <span class="feature__icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-clock"></use></svg></span>
+          <div>
+            <h3 class="feature__title">Disponibilité 7j/7</h3>
+            <p class="feature__text">Week-ends et jours fériés compris, y compris pour les urgences de nuit.</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       5. COMMENT ÇA MARCHE
+       ============================================================== -->
+  <section class="section section--alt" id="processus">
+    <div class="container">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Notre méthode</p>
+        <h2 class="section__title">Comment ça marche ?</h2>
+        <p class="section__subtitle">Quatre étapes simples, du premier appel à la résolution du problème.</p>
+      </header>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">1</span>
+          <h3 class="step__title">Vous nous contactez</h3>
+          <p class="step__text">Par téléphone, WhatsApp ou via le formulaire. Nous vous répondons immédiatement.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">2</span>
+          <h3 class="step__title">Nous établissons un devis gratuit</h3>
+          <p class="step__text">Diagnostic sur place et devis clair et détaillé, sans aucun engagement de votre part.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">3</span>
+          <h3 class="step__title">Nous intervenons rapidement</h3>
+          <p class="step__text">Dès votre accord, notre artisan réalise les travaux avec du matériel professionnel.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">4</span>
+          <h3 class="step__title">Le problème est résolu</h3>
+          <p class="step__text">Nous testons l'installation, nettoyons le chantier et vous garantissons l'intervention.</p>
+        </li>
+      </ol>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       6. AVIS CLIENTS
+       ============================================================== -->
+  <section class="section" id="avis">
+    <div class="container">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Témoignages</p>
+        <h2 class="section__title">Ce que disent nos clients</h2>
+        <p class="section__subtitle">Une note moyenne de 4,9/5 sur 128 avis vérifiés.</p>
+      </header>
+
+      <div class="grid grid--4 reviews__grid">
+
+        <article class="review reveal">
+          <div class="review__stars" role="img" aria-label="Note : 5 étoiles sur 5">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+          </div>
+          <blockquote class="review__text">
+            « Fuite sous l'évier un dimanche soir : plombier chez moi en 25 minutes.
+            Travail propre et tarif exactement conforme au devis annoncé. »
+          </blockquote>
+          <footer class="review__author">
+            <span class="avatar" aria-hidden="true">SM</span>
+            <span><strong>Sophie M.</strong><small>Paris 11e</small></span>
+          </footer>
+        </article>
+
+        <article class="review reveal">
+          <div class="review__stars" role="img" aria-label="Note : 5 étoiles sur 5">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+          </div>
+          <blockquote class="review__text">
+            « Recherche de fuite dans un mur sans rien casser. Le problème a été localisé
+            en une heure. Je recommande vraiment leur sérieux. »
+          </blockquote>
+          <footer class="review__author">
+            <span class="avatar" aria-hidden="true">KB</span>
+            <span><strong>Karim B.</strong><small>Boulogne-Billancourt</small></span>
+          </footer>
+        </article>
+
+        <article class="review reveal">
+          <div class="review__stars" role="img" aria-label="Note : 4 étoiles sur 5">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon icon--muted" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+          </div>
+          <blockquote class="review__text">
+            « Remplacement complet du chauffe-eau en une matinée. Équipe ponctuelle,
+            explications claires et chantier laissé impeccable. »
+          </blockquote>
+          <footer class="review__author">
+            <span class="avatar" aria-hidden="true">CL</span>
+            <span><strong>Claire L.</strong><small>Montreuil</small></span>
+          </footer>
+        </article>
+
+        <article class="review reveal">
+          <div class="review__stars" role="img" aria-label="Note : 5 étoiles sur 5">
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-star"></use></svg>
+          </div>
+          <blockquote class="review__text">
+            « Nous faisons appel à AquaPro pour l'entretien de nos immeubles depuis 3 ans.
+            Réactivité et facturation toujours transparentes. »
+          </blockquote>
+          <footer class="review__author">
+            <span class="avatar" aria-hidden="true">TD</span>
+            <span><strong>Thomas D.</strong><small>Syndic — Paris 15e</small></span>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       7. FAQ (accordéon accessible)
+       ============================================================== -->
+  <section class="section section--alt" id="faq">
+    <div class="container container--narrow">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Questions fréquentes</p>
+        <h2 class="section__title">Vous vous demandez peut-être…</h2>
+        <p class="section__subtitle">Les réponses aux questions que nos clients posent le plus souvent.</p>
+      </header>
+
+      <div class="faq" id="faqList">
+
+        <!-- Un bloc = une question. Le JS gère l'ouverture/fermeture. -->
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+              <span>Le devis est-il vraiment gratuit ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+            <p>Oui. Le déplacement et le devis sont entièrement gratuits et sans engagement.
+              Vous ne payez qu'après avoir accepté le devis et une fois les travaux réalisés.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+              <span>En combien de temps intervenez-vous en urgence ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+            <p>En moyenne <strong>30 minutes</strong> sur Paris intra-muros et moins d'une heure
+              en petite couronne, 7j/7, y compris la nuit et les jours fériés.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+              <span>Quelles zones desservez-vous ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+            <p>Paris (tous arrondissements) ainsi que les Hauts-de-Seine, la Seine-Saint-Denis
+              et le Val-de-Marne. Contactez-nous pour vérifier votre commune.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+              <span>Quels moyens de paiement acceptez-vous ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+            <p>Carte bancaire, espèces, virement et chèque. Une facture détaillée vous est
+              systématiquement remise après l'intervention.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+              <span>Vos interventions sont-elles garanties ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+            <p>Toutes nos interventions sont garanties <strong>1 an</strong> (pièces et main-d'œuvre)
+              et notre entreprise est couverte par une assurance décennale.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <h3>
+            <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+              <span>Que faire en attendant votre arrivée en cas de fuite ?</span>
+              <svg class="icon faq__chevron" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </button>
+          </h3>
+          <div class="faq__answer" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+            <p>Fermez le robinet d'arrêt général, coupez l'électricité de la zone concernée si
+              l'eau s'en approche, puis épongez. Nous vous guidons par téléphone si besoin.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==============================================================
+       8. CONTACT
+       ============================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Contact</p>
+        <h2 class="section__title">Demandez votre devis gratuit</h2>
+        <p class="section__subtitle">
+          Réponse sous 15 minutes en journée. Pour une urgence, préférez l'appel téléphonique.
+        </p>
+      </header>
+
+      <div class="contact__grid">
+
+        <!-- Coordonnées -->
+        <div class="contact__info reveal">
+
+          <a class="info-item" href="tel:+33612345678">
+            <span class="info-item__icon"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-phone"></use></svg></span>
+            <span><strong>Téléphone</strong><small>06 12 34 56 78</small></span>
+          </a>
+
+          <a class="info-item" href="https://wa.me/33612345678?text=Bonjour%2C%20je%20souhaite%20un%20devis%20de%20plomberie."
+             target="_blank" rel="noopener">
+            <span class="info-item__icon info-item__icon--green"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></span>
+            <span><strong>WhatsApp</strong><small>Envoyez-nous une photo du problème</small></span>
+          </a>
+
+          <a class="info-item" href="mailto:contact@aquapro-plomberie.fr">
+            <span class="info-item__icon"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-mail"></use></svg></span>
+            <span><strong>Email</strong><small>contact@aquapro-plomberie.fr</small></span>
+          </a>
+
+          <div class="info-item info-item--static">
+            <span class="info-item__icon"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-pin"></use></svg></span>
+            <span><strong>Adresse</strong><small>12 rue des Artisans, 75011 Paris</small></span>
+          </div>
+
+          <div class="info-item info-item--static">
+            <span class="info-item__icon"><svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-clock"></use></svg></span>
+            <span><strong>Horaires</strong><small>7j/7 — 24h/24 pour les urgences</small></span>
+          </div>
+
+          <!-- Boutons d'action rapides -->
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="tel:+33612345678">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-phone"></use></svg>
+              Appeler
+            </a>
+            <a class="btn btn--whatsapp" href="https://wa.me/33612345678?text=Bonjour%2C%20je%20souhaite%20un%20devis%20de%20plomberie."
+               target="_blank" rel="noopener">
+              <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulaire de contact -->
+        <div class="contact__form-wrap reveal">
+          <!--
+            👉 Le formulaire est validé en JavaScript (script.js).
+            Pour recevoir réellement les messages sur GitHub Pages (site statique),
+            utilisez un service externe, par exemple Formspree :
+            <form action="https://formspree.io/f/VOTRE_ID" method="POST"> …
+          -->
+          <form class="form" id="contactForm" novalidate>
+
+            <div class="form__group">
+              <label class="form__label" for="name">Nom complet <span aria-hidden="true">*</span></label>
+              <input class="form__input" type="text" id="name" name="name"
+                     placeholder="Jean Dupont" autocomplete="name" required
+                     aria-describedby="error-name">
+              <p class="form__error" id="error-name" role="alert"></p>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="phone">Téléphone <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="tel" id="phone" name="phone"
+                       placeholder="06 12 34 56 78" autocomplete="tel" required
+                       aria-describedby="error-phone">
+                <p class="form__error" id="error-phone" role="alert"></p>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="email">Email <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="email" id="email" name="email"
+                       placeholder="jean.dupont@email.fr" autocomplete="email" required
+                       aria-describedby="error-email">
+                <p class="form__error" id="error-email" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="message">Votre message <span aria-hidden="true">*</span></label>
+              <textarea class="form__input form__textarea" id="message" name="message" rows="5"
+                        placeholder="Décrivez votre besoin : type de problème, adresse, urgence…"
+                        required aria-describedby="error-message"></textarea>
+              <p class="form__error" id="error-message" role="alert"></p>
+            </div>
+
+            <button class="btn btn--primary btn--lg btn--block" type="submit">
+              Envoyer ma demande
+            </button>
+
+            <!-- Message de confirmation affiché par le JS -->
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+
+            <p class="form__note">
+              Vos données ne sont utilisées que pour répondre à votre demande.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ================================================================
+     9. PIED DE PAGE
+     ================================================================ -->
+<footer class="footer">
+  <div class="container footer__grid">
+
+    <div class="footer__col">
+      <a class="logo logo--footer" href="#hero">
+        <span class="logo__mark" aria-hidden="true">
+          <svg class="icon" width="22" height="22"><use href="#icon-drop-fix"></use></svg>
+        </span>
+        <span class="logo__text">Aqua<strong>Pro</strong></span>
+      </a>
+      <p class="footer__about">
+        Artisan plombier à Paris et en Île-de-France depuis 15 ans.
+        Dépannage, installation et rénovation, 7j/7.
+      </p>
+      <ul class="socials" aria-label="Réseaux sociaux">
+        <li><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-facebook"></use></svg></a></li>
+        <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-instagram"></use></svg></a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a></li>
+        <li><a href="https://wa.me/33612345678" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a></li>
+      </ul>
+    </div>
+
+    <nav class="footer__col" aria-label="Liens du site">
+      <h2 class="footer__title">Navigation</h2>
+      <ul class="footer__links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#services">Nos services</a></li>
+        <li><a href="#pourquoi">Pourquoi nous choisir</a></li>
+        <li><a href="#processus">Comment ça marche</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h2 class="footer__title">Nos services</h2>
+      <ul class="footer__links">
+        <li><a href="#services">Dépannage plomberie</a></li>
+        <li><a href="#services">Recherche de fuite</a></li>
+        <li><a href="#services">Débouchage canalisation</a></li>
+        <li><a href="#services">Installation sanitaire</a></li>
+        <li><a href="#services">Installation chauffe-eau</a></li>
+        <li><a href="#services">Rénovation plomberie</a></li>
+      </ul>
+    </div>
+
+    <address class="footer__col footer__contact">
+      <h2 class="footer__title">Coordonnées</h2>
+      <p><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-pin"></use></svg>
+        12 rue des Artisans, 75011 Paris</p>
+      <p><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-phone"></use></svg>
+        <a href="tel:+33612345678">06 12 34 56 78</a></p>
+      <p><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-mail"></use></svg>
+        <a href="mailto:contact@aquapro-plomberie.fr">contact@aquapro-plomberie.fr</a></p>
+      <p><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-clock"></use></svg>
+        Ouvert 7j/7 — Urgences 24h/24</p>
+    </address>
+
+  </div>
+
+  <div class="container footer__bottom">
+    <p>&copy; <span id="year">2026</span> AquaPro Plomberie — Tous droits réservés.</p>
+    <p>SIRET 000 000 000 00000 — Assurance décennale</p>
+  </div>
+</footer>
+
+
+<!-- Bouton « Retour en haut » (affiché par le JS après défilement) -->
+<button class="to-top" id="toTop" type="button" aria-label="Retour en haut de la page">
+  <svg class="icon" width="22" height="22" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+</button>
+
+<!-- Bouton flottant d'appel rapide (visible sur mobile) -->
+<a class="floating-call" href="tel:+33612345678" aria-label="Appeler AquaPro Plomberie">
+  <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-phone"></use></svg>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
